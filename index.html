@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Happy Birthday Fahad! - A Special Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="background-gradient"></div>
+    <div class="particles-container" id="particles"></div>
+    <div class="floating-hearts" id="hearts"></div>
+    
+    <!-- Entry Scene -->
+    <div class="entry-scene" id="entryScene">
+        <div class="entry-text">
+            <h1 class="glow-text" id="firstText">Hey Fahad...</h1>
+            <h2 class="glow-text delay-1" id="secondText">Someone has a surprise for you <span class="emoji">?</span></h2>
+        </div>
+        <button class="reveal-btn" id="revealBtn">
+            <span class="btn-text">Click to Reveal <span class="emoji">?</span></span>
+            <div class="btn-glow"></div>
+        </button>
+    </div>
+
+    <!-- Main Surprise Scene -->
+    <div class="surprise-scene" id="surpriseScene">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <div class="hero-particles"></div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="birthday-text" id="birthdayText">
+                    <h1 class="main-title">
+                        <span class="letter">?</span><span class="letter">H</span><span class="letter">A</span><span class="letter">P</span><span class="letter">P</span><span class="letter">Y</span>
+                        <span class="space"></span>
+                        <span class="letter">B</span><span class="letter">I</span><span class="letter">R</span><span class="letter">T</span><span class="letter">H</span><span class="letter">D</span><span class="letter">A</span><span class="letter">Y</span>
+                        <span class="space"></span>
+                        <span class="letter">D</span><span class="letter">E</span><span class="letter">A</span><span class="letter">R</span>
+                        <span class="space"></span>
+                        <span class="letter">F</span><span class="letter">A</span><span class="letter">H</span><span class="letter">A</span><span class="letter">D</span>
+                        <span class="emoji">?</span><span class="emoji">?</span>
+                    </h1>
+                </div>
+
+                <div class="emotional-message" id="emotionalMessage">
+                    <p class="message-text">
+                        You are not just a friend, you are my brother <span class="heart">?</span><br>
+                        May your life be full of success, happiness and endless smiles.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Precious Memories</h2>
+                    <div class="title-decoration"></div>
+                </div>
+                
+                <div class="memory-cards">
+                    <div class="memory-card featured">
+                        <div class="card-icon">?</div>
+                        <div class="card-content">
+                            <h3>Good Times Together</h3>
+                            <p>Unforgettable moments</p>
+                        </div>
+                    </div>
+                    
+                    <div class="memory-card">
+                        <div class="card-icon">?</div>
+                        <div class="card-content">
+                            <h3>Brotherhood Forever</h3>
+                            <p>Always there for each other</p>
+                        </div>
+                    </div>
+                    
+                    <div class="memory-card">
+                        <div class="card-icon">?</div>
+                        <div class="card-content">
+                            <h3>Best Friends</h3>
+                            <p>Making memories last</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slideshow Section -->
+        <section class="slideshow-section">
+            <div class="container">
+                <div class="messages-showcase" id="messagesShowcase">
+                    <div class="message-slide active">
+                        <div class="message-icon-large">?</div>
+                        <div class="message-content">
+                            <h3>Good Times Together</h3>
+                            <p>Every moment spent together is precious</p>
+                        </div>
+                    </div>
+                    <div class="message-slide">
+                        <div class="message-icon-large">?</div>
+                        <div class="message-content">
+                            <h3>Unforgettable Moments</h3>
+                            <p>Creating memories that last forever</p>
+                        </div>
+                    </div>
+                    <div class="message-slide">
+                        <div class="message-icon-large">?</div>
+                        <div class="message-content">
+                            <h3>Brotherhood Forever</h3>
+                            <p>More than friends, we're family</p>
+                        </div>
+                    </div>
+                    <div class="message-slide">
+                        <div class="message-icon-large">?</div>
+                        <div class="message-content">
+                            <h3>Making Memories</h3>
+                            <p>Every day is an adventure</p>
+                        </div>
+                    </div>
+                    <div class="message-slide">
+                        <div class="message-icon-large">?</div>
+                        <div class="message-content">
+                            <h3>Best Friends</h3>
+                            <p>Through thick and thin</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Slideshow Controls -->
+                    <div class="slideshow-controls">
+                        <button class="slide-btn prev" id="prevBtn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slide-btn next" id="nextBtn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Slide Indicators -->
+                    <div class="slide-indicators">
+                        <span class="indicator active"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                        <span class="indicator"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cake Section -->
+        <section class="cake-section" id="cakeSection">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Make A Wish</h2>
+                    <div class="title-decoration"></div>
+                </div>
+                
+                <div class="cake-wrapper">
+                    <div class="cake-container">
+                        <div class="cake">
+                            <div class="cake-layer"></div>
+                            <div class="cake-layer middle"></div>
+                            <div class="cake-layer top"></div>
+                            <div class="candles" id="candles">
+                                <div class="candle">
+                                    <div class="flame"></div>
+                                </div>
+                                <div class="candle">
+                                    <div class="flame"></div>
+                                </div>
+                                <div class="candle">
+                                    <div class="flame"></div>
+                                </div>
+                                <div class="candle">
+                                    <div class="flame"></div>
+                                </div>
+                                <div class="candle">
+                                    <div class="flame"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="blow-btn" id="blowBtn">
+                            <span class="btn-text">Blow Candles <span class="emoji">?</span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <button class="music-btn" id="musicBtn">
+            <i class="fas fa-volume-up" id="musicIcon"></i>
+        </button>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
